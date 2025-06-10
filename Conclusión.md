@@ -30,8 +30,8 @@ A pesar de los logros alcanzados, se han identificado varias áreas en las que e
 - **Refactorización y limpieza del código:**  
   Eliminar código obsoleto o en desuso, así como aplicar patrones de diseño y principios SOLID, contribuirá a que el proyecto sea más limpio, eficiente y fácil de entender para futuros desarrolladores.
 
-- **Automatización de pruebas y despliegue:**  
-  Implementar pruebas automatizadas y flujos de integración continua puede mejorar la calidad del software y reducir el tiempo necesario para detectar y corregir errores.
+- **Adición de sección para alumnos:**  
+  Sería interesante pensar en añadir una sección accesible para los alumnos, donde puedan comprobar qué empresas forman parte de la convocatoria, el estado de sus prácticas, qué empresa les ha sido asignada, etc.
 
 ---
 
