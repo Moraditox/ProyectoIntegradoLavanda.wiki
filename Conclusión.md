@@ -1,4 +1,4 @@
-## Conclusiones y Trabajo Futuro
+# Conclusiones y Trabajo Futuro
 
 En esta sección se recogen las reflexiones finales sobre el desarrollo del proyecto, así como las posibles líneas de mejora identificadas y las principales dificultades encontradas durante el proceso. Este análisis es fundamental para orientar futuras iteraciones y facilitar la continuidad del trabajo por parte de otros desarrolladores o equipos, como podrían ser otros alumnos de desarrollo web.
 
