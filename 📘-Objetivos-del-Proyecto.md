@@ -1,6 +1,4 @@
-# Funcionalidades Principales
-
-## Gestión Académica
+# Gestión Académica
 
 - **Importación masiva** de alumnos y profesores desde sistemas externos o archivos estándar (por ejemplo, CSV).
 - Seguimiento del alumnado desde su inscripción hasta la asignación a una práctica.
@@ -8,7 +6,7 @@
 
 ---
 
-## Registro de Empresas Colaboradoras
+# Registro de Empresas Colaboradoras
 
 - Sistema para **registrar, editar y consultar** empresas colaboradoras.
 - Gestión de información clave:
@@ -19,7 +17,7 @@
 
 ---
 
-## Creación y Gestión de Convocatorias
+# Creación y Gestión de Convocatorias
 
 - Las convocatorias son el punto de encuentro entre alumnos, profesores y empresas.
 - Permiten:
@@ -28,7 +26,7 @@
 
 ---
 
-## Seguimiento Centralizado de la FCT
+# Seguimiento Centralizado de la FCT
 
 - Cada convocatoria centraliza toda la información relacionada con la preparación y ejecución de la FCT.
 - Acceso rápido para el profesorado a:
