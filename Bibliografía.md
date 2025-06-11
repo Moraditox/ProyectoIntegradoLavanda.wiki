@@ -1,7 +1,5 @@
 En esta sección se recopilan los principales recursos y referencias consultados durante el desarrollo del proyecto. La documentación oficial y las fuentes aquí listadas han sido fundamentales para la correcta implementación de las funcionalidades, la resolución de dudas técnicas y la adopción de buenas prácticas en el desarrollo.
 
----
-
 ## Documentación utilizada
 
 Documentación utilizada para apoyarnos durante el desarrollo de la aplicación.
