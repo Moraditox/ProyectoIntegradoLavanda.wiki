@@ -1,1 +1,1 @@
-Welcome to the ProyectoIntegradoLavanda wiki!
+Esto es el HOME de mi proyecto
