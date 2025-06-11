@@ -3,14 +3,14 @@ Aquí encontrarás toda la documentación necesaria para comprender, instalar, u
 ## Índice
 
 - [Introducción](1.%20Introducción)
-- [Estudio previo](Estudio%20previo)
-- [Objetivos del Proyecto](Objetivos%20del%20Proyecto)
-- [Requisitos del proyecto](Requisitos%20del%20proyecto)
-- [Configuración del entorno](Configuración%20del%20entorno)
-- [Instalación](Instalación)
-- [Módulos principales](Módulos%20principales)
-- [Herramientas y tecnologías utilizadas](Herramientas%20y%20tecnologías%20utilizadas)
-- [Conclusión](Conclusión)
-- [Bibliografía](Bibliografía)
+- [Estudio previo](2.%20Estudio%20previo)
+- [Objetivos del Proyecto](3.%20Objetivos%20del%20Proyecto)
+- [Requisitos del proyecto](4.%20Requisitos%20del%20proyecto)
+- [Configuración del entorno](5.%20Configuración%20del%20entorno)
+- [Instalación](6.%20Instalación)
+- [Módulos principales](7.%20Módulos%20principales)
+- [Herramientas y tecnologías utilizadas](8.%20Herramientas%20y%20tecnologías%20utilizadas)
+- [Conclusión](9.%20Conclusión)
+- [Bibliografía](10.%20Bibliografía)
 
 ---
