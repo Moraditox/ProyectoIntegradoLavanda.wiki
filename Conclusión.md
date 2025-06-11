@@ -2,8 +2,6 @@
 
 En esta sección se recogen las reflexiones finales sobre el desarrollo del proyecto, así como las posibles líneas de mejora identificadas y las principales dificultades encontradas durante el proceso. Este análisis es fundamental para orientar futuras iteraciones y facilitar la continuidad del trabajo por parte de otros desarrolladores o equipos, como podrían ser otros alumnos de desarrollo web.
 
----
-
 # Conclusiones
 
 - **Importancia de las buenas prácticas:**  
@@ -14,8 +12,6 @@ En esta sección se recogen las reflexiones finales sobre el desarrollo del proy
 
 - **Facilidad de mantenimiento y escalabilidad:**  
   La estructura modular y la separación de responsabilidades han hecho que el mantenimiento y la ampliación de funcionalidades sean tareas más sencillas y menos propensas a errores.
-
----
 
 # Líneas de mejora
 
@@ -33,8 +29,6 @@ A pesar de los logros alcanzados, se han identificado varias áreas en las que e
 - **Adición de sección para alumnos:**  
   Sería interesante pensar en añadir una sección accesible para los alumnos, donde puedan comprobar qué empresas forman parte de la convocatoria, el estado de sus prácticas, qué empresa les ha sido asignada, etc.
 
----
-
 # Dificultades encontradas
 
 Durante el desarrollo del proyecto se han presentado diversos retos, entre los que destacan:
@@ -47,5 +41,3 @@ Durante el desarrollo del proyecto se han presentado diversos retos, entre los q
 
 - **Gestión de versiones y conflictos:**  
   El trabajo colaborativo en un mismo repositorio puede dar lugar a conflictos de versiones, especialmente cuando varios desarrolladores modifican archivos relacionados. El uso de herramientas como Git y la definición de flujos de trabajo claros ayudan a mitigar estos problemas.
-
----
