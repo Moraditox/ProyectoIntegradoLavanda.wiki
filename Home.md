@@ -1,5 +1,3 @@
-¡Bienvenido a la wiki del proyecto!
-
 Aquí encontrarás toda la documentación necesaria para comprender, instalar, utilizar y contribuir a este proyecto. Utiliza el índice para navegar fácilmente entre las diferentes secciones.
 
 ## Índice
