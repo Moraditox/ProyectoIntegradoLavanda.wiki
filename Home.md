@@ -3,6 +3,7 @@ Aquí encontrarás toda la documentación necesaria para comprender, instalar, u
 ## Índice
 
 - [Introducción](Introducción)
+- [Estudio previo](Estudio%20previo)
 - [Objetivos del Proyecto](Objetivos%20del%20Proyecto)
 - [Requisitos del proyecto](Requisitos%20del%20proyecto)
 - [Configuración del entorno](Configuración%20del%20entorno)
