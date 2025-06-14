@@ -16,5 +16,6 @@ Aquí encontrarás toda la documentación necesaria para comprender, instalar, u
 
 - [Bibliografía](a1.%20Bibliografía)
 - [Manual de usuario](a2.%20Manual%20de%20usuario)
+- [Manual de login de google](https://github.com/Moraditox/ProyectoIntegradoLavanda/wiki/a3.-Manual-de-login-de-google)
 
 ---
