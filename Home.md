@@ -6,6 +6,7 @@ Aquí encontrarás toda la documentación necesaria para comprender, instalar, u
 - [Estudio previo](2.%20Estudio%20previo)
 - [Objetivos del Proyecto](3.%20Objetivos%20del%20Proyecto)
 - [Requisitos del proyecto](4.%20Requisitos%20del%20proyecto)
+- [Análisis de diseño](https://github.com/Moraditox/ProyectoIntegradoLavanda/wiki/5.-Análisis-de-diseño)
 - [Configuración del entorno](5.%20Configuración%20del%20entorno)
 - [Instalación](6.%20Instalación)
 - [Módulos principales](7.%20Módulos%20principales)
